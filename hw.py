@@ -1,4 +1,4 @@
-#завдання 1. 
+ #завдання 1. 
 from datetime import datetime, date
 def get_days_from_today(date_str):
     try:
